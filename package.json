@@ -1,0 +1,33 @@
+{
+  "pages": [
+    {
+      "path": "pages/bookshelf/bookshelf",
+      "style": {
+        "navigationBarTitleText": "我的书架"
+      }
+    },
+    {
+      "path": "pages/reader/reader",
+      "style": {
+        "navigationBarTitleText": "阅读",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/catalog/catalog",
+      "style": {
+        "navigationBarTitleText": "目录"
+      }
+    }
+  ],
+  "tabBar": {
+    "list": [
+      {
+        "pagePath": "pages/bookshelf/bookshelf",
+        "text": "书架",
+        "iconPath": "static/icon/bookshelf.png",
+        "selectedIconPath": "static/icon/bookshelf-active.png"
+      }
+    ]
+  }
+}
